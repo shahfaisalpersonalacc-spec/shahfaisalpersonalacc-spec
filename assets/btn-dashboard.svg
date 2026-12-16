@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="34" viewBox="0 0 126 34"><style>
+text{font-family:'JetBrains Mono','Fira Code',Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;}
+.blink{animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+</style><rect x="1" y="1" width="124" height="32" rx="6" fill="#0a0a0a" stroke="#7a1010"/><rect x="14" y="13" width="8" height="8" fill="#ff2d2d"/><text x="30" y="22" fill="#f1f1f1" font-size="13">dashboard</text></svg>

@@ -8,9 +8,9 @@
 
 <img src="./assets/title-stats.svg" width="100%" alt="stats"/>
 
-<img src="https://streak-stats.demolab.com/?user=shahfaisalpersonalacc-spec&background=0A0A0A&border=2A0A0A&stroke=3A0A0A&ring=FF2D2D&fire=FF2D2D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2D2D&sideLabels=9A9A9A&dates=6A6A6A&hide_border=true" width="49%" alt="GitHub streak"/>
+<p><img src="https://streak-stats.demolab.com/?user=shahfaisalpersonalacc-spec&background=0A0A0A&border=2A0A0A&stroke=3A0A0A&ring=FF2D2D&fire=FF2D2D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF2D2D&sideLabels=9A9A9A&dates=6A6A6A&hide_border=true" width="49%" alt="GitHub streak"/></p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahfaisalpersonalacc-spec&bg_color=0A0A0A&color=9A9A9A&line=FF2D2D&point=FFFFFF&area=true&area_color=FF2D2D&hide_title=true&height=300&radius=6&hide_border=true" width="100%" alt="contribution activity"/>
+<p><img src="./assets/activity.svg" width="100%" alt="contribution activity heatmap"/></p>
 
 <img src="./assets/title-projects.svg" width="100%" alt="projects"/>
 
